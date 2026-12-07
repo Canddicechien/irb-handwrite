@@ -2,13 +2,34 @@
 
 讓研究參與者用自己的手機掃 QR Code，直接在研究知情同意書 PDF 上手寫簽名，系統把筆跡寫回原始 PDF 並保存。適合需要「紙本等效手寫簽名」的 IRB（人體研究倫理審查）同意流程，不必列印、掃描或傳遞紙本。
 
+## 畫面
+
+<table>
+  <tr>
+    <td align="center" width="34%"><img src="docs/screenshots/phone-signing.png" alt="手機上在同意書簽名欄手寫簽名" width="260"></td>
+    <td align="center" width="34%"><img src="docs/screenshots/phone-saved.png" alt="送出後顯示已送出與檔名" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center">受試者在手機上手寫簽名</td>
+    <td align="center">送出後顯示完成與檔名</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="docs/screenshots/researcher-qr.png" alt="研究者產生可重複使用的 QR Code" width="620"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">研究者上傳同意書並產生 QR Code</td>
+  </tr>
+</table>
+
+截圖使用虛構的示範同意書與姓名，不含任何實際研究資料。
+
 ## 運作方式
 
 ```
 研究者（電腦）                          研究參與者（手機）
 上傳同意書 PDF ─► 產生 QR Code ───掃碼──► 取得一份獨立的空白副本
                                          閱讀、縮放、手寫簽名
-保存簽好的 PDF ◄─ 伺服器把筆跡寫入原 PDF ◄─ 輸入姓名後儲存
+保存簽好的 PDF ◄─ 伺服器把筆跡寫入原 PDF ◄─ 輸入姓名後送出
 ```
 
 - 同一個 QR Code 可重複使用（90 天內有效）：每次掃描都會開出一份**獨立的空白副本**，彼此的筆跡互不影響。
@@ -22,7 +43,7 @@
 - 使用觸控筆時自動忽略手掌觸碰（palm rejection）。
 - 「前往簽名位置」：自動找出 PDF 中「簽名：」欄位並跳到該處。
 - 復原、清除（清除最後書寫的那一頁）、顯示今日日期。
-- 儲存與下載分開：儲存後即完成；需要副本時，iPhone 透過分享選單「儲存到檔案」，Android 存到「下載」。在 LINE 等 App 內建瀏覽器中會提示改用一般瀏覽器開啟。
+- 送出與下載分開：送出後即完成；需要副本時，iPhone 透過分享選單「儲存到檔案」，Android 存到「下載」。在 LINE 等 App 內建瀏覽器中會提示改用一般瀏覽器開啟。
 
 **研究者（電腦）**
 - 上傳自己的同意書 PDF（12 MB、80 頁以內）、產生 QR Code 與分享連結。
