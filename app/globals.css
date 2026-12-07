@@ -1,0 +1,56 @@
+@import "tailwindcss";
+:root{font-family:Arial,"Microsoft JhengHei",sans-serif;color:#111;background:#fff;font-size:15px}*{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}button,select{color:#111;background:#fff;border:1px solid #aaa;border-radius:4px}button{min-height:42px;padding:7px 12px;cursor:pointer;touch-action:manipulation}button:hover{background:#eee}button:disabled{opacity:.35;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #111;outline-offset:2px}a{color:#111}button[aria-pressed="true"],.save-button{background:#222;color:#fff;border-color:#222}.signing-page{height:100dvh;display:flex;flex-direction:column;overflow:hidden;touch-action:pan-x pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.share-url,.saved-dialog p{-webkit-user-select:text;user-select:text}.document-header{padding:8px 12px;border-bottom:1px solid #ccc;flex-shrink:0}.file-row,.date-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.filename{flex:1;text-align:center;font-size:20px;font-weight:700;color:#111;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.setup-controls{display:flex;gap:6px;flex-shrink:0}.setup-controls button{font-size:13px;min-height:36px;padding:6px 9px}.date-row{margin-top:8px}.date-hint{font-size:20px;font-weight:700;color:#d00000;white-space:nowrap}.date-row select{min-height:36px;font-size:13px;width:150px;max-width:46%;padding:4px}.document-area{flex:1;min-height:0;overflow:auto;position:relative;background:#e8e8e8;padding:8px;overscroll-behavior:contain}.pdf-pages{width:max-content;min-width:100%}.pdf-page{position:relative;background:#fff;margin:0 auto 12px;flex-shrink:0}.pdf-base,.ink-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.ink-canvas{pointer-events:none}.ink-canvas.writing{pointer-events:auto;touch-action:none;cursor:crosshair}.page-message{position:absolute;inset:0;display:grid;place-items:center;color:#555;background:#ffffffb0;pointer-events:none}.empty-message{padding:25px;text-align:center;color:#555}.controls{border-top:1px solid #bbb;background:#fff;flex-shrink:0;padding:6px 10px max(8px,env(safe-area-inset-bottom))}.status-row{display:flex;align-items:center;gap:10px;min-height:22px;margin-bottom:6px}.save-status{font-size:12px;overflow-wrap:anywhere;flex:1}.save-status.hint{color:#666}.download-again{min-height:32px;font-size:12px;padding:5px 8px}.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.mode-buttons,.zoom-buttons{display:flex;align-items:center;gap:4px}.zoom-buttons>button{min-width:42px;padding:5px}.zoom-buttons .zoom-value{font-size:13px;min-width:56px}.save-button{margin-left:auto;min-width:105px}.save-button:hover{background:#444}.error-message{padding:9px 12px;background:#fff1ef;color:#a00;border-bottom:1px solid #dbaaa1;font-size:14px}.error-message a{margin-left:10px}.dialog-backdrop{position:fixed;inset:0;z-index:10;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;background:#0006;padding:16px}.qr-dialog{background:#fff;border:1px solid #777;padding:18px;max-width:100%;width:340px;max-height:95dvh;overflow:auto;text-align:center}.qr-dialog h2{font-size:18px;font-weight:500;margin:0 0 8px}.qr-dialog img{width:260px;height:260px;max-width:100%;display:block;margin:auto}.share-url{display:block;font-size:12px;overflow-wrap:anywhere;margin:8px 0 14px}.qr-dialog>div{display:flex;justify-content:center;gap:10px}
+.saved-dialog p{margin:0 0 10px;font-size:15px;line-height:1.5}
+.ink-canvas{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.name-dialog p{margin:0 0 10px;font-size:14px;color:#333}
+.name-dialog .name-warning{color:#d00000;font-weight:700;font-size:16px;line-height:1.5}
+/* 16px keeps iOS from zooming on focus; the page disables text selection, which iOS also applies to inputs. */
+.name-dialog input{display:block;width:100%;margin:0 0 14px;padding:10px;font-size:16px;border:1px solid #888;border-radius:4px;-webkit-user-select:text;user-select:text}
+.qr-note{font-size:13px;color:#333;margin:8px 0 0;line-height:1.5}
+.saved-dialog .file-number{font-weight:600}
+.saved-dialog>div{flex-wrap:wrap}
+.saved-dialog .saved-note{font-size:12px;color:#555;text-align:left}
+.saved-dialog .button-link{display:inline-flex;align-items:center;min-height:42px;padding:7px 12px;border:1px solid #222;border-radius:4px;background:#222;color:#fff;text-decoration:none;font-size:14px}
+@media(max-width:540px){button{font-size:14px;min-height:44px;padding:7px 10px}.document-header{padding:7px 8px}.filename{font-size:18px}.date-hint{font-size:18px}.setup-controls button{font-size:12px;min-height:36px;padding:5px 7px}.setup-controls{gap:4px}.date-row{gap:6px;margin-top:5px}.date-row select{width:137px;min-height:34px;font-size:12px}.controls{padding-left:8px;padding-right:8px}.tools{gap:6px}.mode-buttons{flex:1 0 calc(100% - 154px)}.mode-buttons button{min-width:58px}.zoom-buttons{flex:0 0 148px;justify-content:flex-end}.tools>.save-button{flex:1;margin-left:0}.tools>button:not(.save-button){flex:0 0 62px}.status-row{gap:7px}.save-status{font-size:11px}.document-area{padding:5px}.qr-dialog{padding:14px}.name-warning .warning-lead{display:block}}
+@media(max-width:350px){.date-row{flex-wrap:wrap}.date-hint{font-size:16px}.date-row select{max-width:100%;width:100%}.setup-controls button{font-size:11px;padding:5px}.filename{font-size:16px}.zoom-buttons{gap:2px}.mode-buttons button{min-width:50px}.zoom-buttons>button{min-width:36px}.zoom-buttons .zoom-value{min-width:48px}.tools>button:not(.save-button){flex-basis:55px}}
+@media(max-height:500px){.document-header{padding:4px 10px}.file-row{display:none}.date-row{margin-top:0}.controls{display:flex;align-items:center;gap:12px;padding:4px 10px}.status-row{display:none}.save-status,.download-again{display:none}.tools{flex:1;flex-wrap:nowrap}.tools button{min-height:36px;font-size:13px;padding:4px 9px}.save-button{min-width:90px}.date-row select{min-height:30px}}
+/* Tablets: touch screens at least 600px both ways (so phones in landscape and mouse-driven desktops keep their layouts). */
+@media(hover:none) and (pointer:coarse) and (min-width:600px) and (min-height:600px){
+button{min-height:52px;font-size:17px;padding:8px 16px}
+.document-header{padding:10px 16px}
+.filename{font-size:22px}
+.setup-controls{gap:8px}
+.setup-controls button{min-height:44px;font-size:15px;padding:6px 14px}
+.date-row{margin-top:10px}
+.date-hint{font-size:22px}
+.date-row select{min-height:44px;font-size:15px;width:220px;max-width:50%}
+.document-area{padding:12px}
+.controls{padding:10px 16px max(12px,env(safe-area-inset-bottom))}
+.save-status{font-size:14px}
+.download-again{min-height:40px;font-size:14px}
+.tools{gap:10px}
+.mode-buttons,.zoom-buttons{gap:6px}
+.mode-buttons button{min-width:80px}
+.zoom-buttons>button{min-width:52px}
+.zoom-buttons .zoom-value{min-width:72px;font-size:16px}
+.save-button{min-width:150px}
+.qr-dialog{width:420px;padding:24px}
+.qr-dialog img{width:300px;height:300px}
+}
+/* Landscape tablets: toolbar becomes a right sidebar so the PDF keeps the full height. */
+@media(hover:none) and (pointer:coarse) and (min-width:900px) and (min-height:600px) and (orientation:landscape){
+.signing-page{display:grid;grid-template-columns:minmax(0,1fr) 230px;grid-template-rows:auto auto minmax(0,1fr)}
+.document-header{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:8px 16px}
+.file-row{flex:1;min-width:0}
+.date-row{margin-top:0;gap:12px}
+.error-message{grid-column:1/-1}
+.document-area{grid-column:1;grid-row:3}
+.controls{grid-column:2;grid-row:3;display:flex;flex-direction:column;border-top:0;border-left:1px solid #bbb;padding:14px 14px max(14px,env(safe-area-inset-bottom));overflow:auto}
+.status-row{flex-wrap:wrap;margin-bottom:12px}
+.tools{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto 1fr;gap:10px}
+.mode-buttons,.zoom-buttons{grid-column:1/-1;display:flex}
+.mode-buttons button,.zoom-buttons .zoom-value{flex:1}
+.zoom-buttons>button{flex:1;min-width:0}
+.save-button{grid-column:1/-1;grid-row:4;align-self:end;margin-left:0;min-height:64px;font-size:19px}
+}

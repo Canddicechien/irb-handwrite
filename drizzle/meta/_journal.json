@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792474351539,
+      "tag": "0000_sticky_jigsaw",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793616779633,
+      "tag": "0001_share_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793618476740,
+      "tag": "0002_signer_name",
+      "breakpoints": true
+    }
+  ]
+}

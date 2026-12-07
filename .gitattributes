@@ -1,0 +1,7 @@
+# Normalize text files to LF in the repository.
+* text=auto
+# Windows launchers must keep CRLF, even in a GitHub ZIP download, or cmd mis-parses labels.
+*.cmd text eol=crlf
+# Shell scripts must keep LF.
+*.sh text eol=lf
+*.pdf binary
